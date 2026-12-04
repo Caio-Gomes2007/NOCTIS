@@ -87,3 +87,42 @@ NOCTIS is currently under development. Features listed above represent project g
 ## License
 
 License not yet defined.
+
+
+
+
+# NOCTIS
+
+### Um caderno digital simples, local e minimalista.
+
+NOCTIS é um caderno digital minimalista desenvolvido para organizar, escrever e gerenciar anotações pessoais utilizando arquivos Markdown.
+
+O projeto prioriza simplicidade, privacidade, portabilidade e acesso offline. Em vez de armazenar as anotações em um banco de dados proprietário, o NOCTIS utiliza arquivos Markdown independentes, organizados em cadernos e páginas.
+
+> Escreva. Organize. Preserve suas ideias.
+
+---
+
+## Visão geral
+
+O NOCTIS busca oferecer um ambiente simples e livre de distrações para escrita e organização de anotações pessoais.
+
+A ideia principal é manter tudo simples: cadernos contêm páginas, páginas contêm textos em Markdown e todo o conteúdo permanece armazenado localmente no computador do usuário.
+
+## Princípios do projeto
+
+- **Minimalismo:** uma interface limpa, focada na escrita.
+- **Armazenamento local:** as anotações ficam no próprio computador.
+- **Privacidade:** sem necessidade de contas ou serviços em nuvem.
+- **Portabilidade:** as anotações permanecem acessíveis como arquivos Markdown comuns.
+- **Acesso offline:** projetado para funcionar sem conexão com a internet.
+- **Simplicidade:** ferramentas essenciais, sem complexidade desnecessária.
+
+## Funcionalidades planejadas
+
+- [ ] Criar e gerenciar cadernos.
+- [ ] Criar, editar, renomear e excluir páginas.
+- [ ] Editor Markdown.
+- [ ] Visualização formatada do Markdown.
+- [ ] Salvamento automático.
+- [ ] Pesquisa de
