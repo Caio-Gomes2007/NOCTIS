@@ -1,0 +1,17 @@
+# Ambiente virtual Python
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Dados pessoais e anotações
+data/*
+!data/.gitkeep
+
+# Variáveis de ambiente
+.env
+
+# Arquivos temporários
+*.swp
+*.bak
